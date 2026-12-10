@@ -4,7 +4,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/mist_a13.mk
+    $(LOCAL_DIR)/lineage_a13.mk
 
 COMMON_LUNCH_CHOICES := \
     lineage_a13-user \
