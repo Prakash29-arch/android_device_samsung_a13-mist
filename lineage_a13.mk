@@ -6,7 +6,7 @@
 $(call inherit-product, device/samsung/a13/device.mk)
 $(call inherit-product, device/samsung/s5e3830-common/custom_common.mk)
 
-PRODUCT_NAME := a13
+PRODUCT_NAME := a13nsxx
 PRODUCT_DEVICE := a13
 PRODUCT_SYSTEM_DEVICE := a13
 
@@ -15,7 +15,7 @@ PRODUCT_MODEL := SM-A135F
 PRODUCT_BRAND := samsung
 PRODUCT_MANUFACTURER := samsung
 
-PRODUCT_SYSTEM_NAME := a13
+PRODUCT_SYSTEM_NAME := a13nsxx
 PRODUCT_SYSTEM_BRAND := samsung
 PRODUCT_SYSTEM_MANUFACTURER := samsung
 PRODUCT_SYSTEM_MODEL := SM-A135F
@@ -23,7 +23,7 @@ PRODUCT_SYSTEM_MODEL := SM-A135F
 PRODUCT_GMS_CLIENTID_BASE := android-samsung-ss
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="a13nsxx-user 17 UP1A.231005.007 A135FXXSEEZB2 release-keys" \
-    BuildFingerprint=samsung/a13nsxx/a13:17/UP1A.231005.007/A135FXXSEEZB2:user/release-keys
+    BuildDesc="a13nsxx-user 17 CP2A.260605.016 A135FXXSEEZB2 release-keys" \
+    BuildFingerprint=samsung/a13nsxx/a13:17/CP2A.260605.016/A135FXXSEEZB2:user/release-keys
     DeviceProduct=a13nsxx \
     SystemName=a13
