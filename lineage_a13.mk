@@ -8,7 +8,6 @@ $(call inherit-product, device/samsung/s5e3830-common/custom_common.mk)
 
 # Galaxy A13 4G (SM-A135F) identity
 
-PRODUCT_NAME := mist_a13
 PRODUCT_BRAND := samsung
 PRODUCT_DEVICE := a13
 PRODUCT_MANUFACTURER := samsung
