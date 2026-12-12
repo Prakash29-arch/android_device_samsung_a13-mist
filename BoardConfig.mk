@@ -39,6 +39,13 @@ TARGET_KERNEL_SOURCE := kernel/samsung/a13
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules.load))
 BOOT_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD)
 
+# Recovery is a self-contained boot v2 image: nothing is loaded from the boot ramdisk,
+# so it needs its own trimmed module set (camera, GPU, audio, modem, Wi-Fi, HID dropped).
+# First stage init reads lib/modules/modules.load.recovery. Names below are unverified for
+# this build system, check with: grep -rn RECOVERY_KERNEL_MODULES build/make
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules.load.recovery))
+BOARD_RECOVERY_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD)
+
 BOARD_SUPER_PARTITION_SIZE := 6308233216
 BOARD_GROUP_BASIC_SIZE := 6304038912
 BOARD_GROUP_BASIC_PARTITION_LIST := system vendor product odm
@@ -48,7 +55,7 @@ TARGET_COPY_OUT_VENDOR_DLKM := vendor/vendor_dlkm
 TARGET_OTA_ASSERT_DEVICE := a13
 TARGET_RELEASETOOLS_EXTENSIONS := $(DEVICE_PATH)/releasetools
 
-TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/fstab.s5e3830
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery.fstab
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Fingerprint
