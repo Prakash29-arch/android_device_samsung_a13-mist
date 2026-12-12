@@ -1,5 +1,4 @@
-#
-# SPDX-FileCopyrightText: 2026 Langsdorff
+
 # SPDX-License-Identifier: Apache-2.0
 #
 
@@ -10,7 +9,7 @@ $(call inherit-product, device/samsung/s5e3830-common/custom_common.mk)
 # Galaxy A13 4G (SM-A135F) identity
 
 PRODUCT_DEVICE := a13
-PRODUCT_NAME := lineage_a13
+PRODUCT_NAME := mist_a13
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-A135F
 PRODUCT_MANUFACTURER := samsung
