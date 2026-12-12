@@ -1,5 +1,4 @@
-#
-# SPDX-FileCopyrightText: 2026 Langsdorff
+
 # SPDX-License-Identifier: Apache-2.0
 #
 
@@ -9,17 +8,46 @@ $(call inherit-product, device/samsung/s5e3830-common/custom_common.mk)
 
 # Galaxy A13 4G (SM-A135F) identity
 
-PRODUCT_DEVICE := a13
-PRODUCT_NAME := lineage_a13
 PRODUCT_BRAND := samsung
-PRODUCT_MODEL := SM-A135F
+PRODUCT_DEVICE := a13
 PRODUCT_MANUFACTURER := samsung
+PRODUCT_MODEL := SM-A135F
+PRODUCT_NAME := a13nsxx
 
+PRODUCT_SYSTEM_BRAND := samsung
+PRODUCT_SYSTEM_DEVICE := a13
+PRODUCT_SYSTEM_MANUFACTURER := samsung
+PRODUCT_SYSTEM_MODEL := SM-A135F
+PRODUCT_SYSTEM_NAME := a13nsxx
+
+PRODUCT_SYSTEM_EXT_NAME := a13nsxx
+PRODUCT_PRODUCT_NAME := a13nsxx
+PRODUCT_VENDOR_NAME := a13nsxx
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung-ss
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="a13nsxx-user 17 CP2A.260605.016 A135FXXSEEZB2 release-keys" \
-    BuildFingerprint=samsung/a13nsxx/a13:17/CP2A.260605.016/A135FXXSEEZB2:user/release-keys
-    DeviceProduct=a13nsxx \
-    SystemName=a13
+    BuildFingerprint=samsung/a13nsxx/a13:14/UP1A.231005.007/A135FXXSEEZB2:user/release-keys \
+    DeviceProduct=a13nsxx
+    SystemBrand=samsung \
+    SystemDevice=a13 \
+    SystemManufacturer=samsung \
+    SystemModel="SM-A135F" \
+    SystemName=a13nsxx \
+    VendorName=a13nsxx \
+    ProductName=a13nsxx \
+    SystemExtName=a13nsxx
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    debug.hwui.renderer=skiavk
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.hwui.texture_cache_size=72 \
+    ro.hwui.layer_cache_size=48 \
+    ro.hwui.r_render_thread_policy=1 \
+    dalvik.vm.dex2oat-filter=speed-profile
+
+# Disable window blurs by default to avoid SystemUI/BlurChoreographer stalls on a13
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    disable_window_blurs=1

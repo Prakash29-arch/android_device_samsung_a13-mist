@@ -43,8 +43,6 @@ BOOT_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD)
 # so it needs its own trimmed module set (camera, GPU, audio, modem, Wi-Fi, HID dropped).
 # First stage init reads lib/modules/modules.load.recovery. Names below are unverified for
 # this build system, check with: grep -rn RECOVERY_KERNEL_MODULES build/make
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules.load.recovery))
-BOARD_RECOVERY_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD)
 
 BOARD_SUPER_PARTITION_SIZE := 6308233216
 BOARD_GROUP_BASIC_SIZE := 6304038912
@@ -60,3 +58,6 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Fingerprint
 $(call soong_config_set_bool,samsungFingerprintVars,use_32bit_hal,true)
+
+BOARD_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat device/samsung/a13/modules.load.recovery))
+RECOVERY_KERNEL_MODULES := $(BOARD_RECOVERY_KERNEL_MODULES_LOAD)
