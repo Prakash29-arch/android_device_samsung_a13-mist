@@ -34,7 +34,6 @@ vendor/firmware/SetMultiCalInfo.bin
 vendor/firmware/SoundBoosterParam.bin
 vendor/firmware/txse1.bin
 vendor/firmware/txse2.bin
-vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so
 vendor/lib/hw/audio.primary.default.so
 vendor/lib/hw/audio.primary.s5e3830.so
 vendor/lib/lib_SoundAlive_AlbumArt_ver105.so
@@ -174,15 +173,10 @@ vendor/lib64/libwrappergps.so
 # Graphics / Mali
 vendor/lib/egl/libGLES_mali.so
 vendor/lib/hw/vulkan.mali.so
-vendor/lib/libexynosutils.so:vendor/lib/libexynosutils_sec.so;FIX_SONAME
-vendor/lib/libexynosv4l2.so:vendor/lib/libexynosv4l2_sec.so;FIX_SONAME
 vendor/lib/libOpenCL.so;MODULE_SUFFIX=_stock
 vendor/lib64/egl/libGLES_mali.so
 vendor/lib64/hw/vulkan.mali.so
 vendor/lib64/libexynosscaler.so:vendor/lib64/libexynosscaler_sec.so;FIX_SONAME
-vendor/lib64/libexynosutils.so:vendor/lib64/libexynosutils_sec.so;FIX_SONAME
-vendor/lib64/libexynosv4l2.so:vendor/lib64/libexynosv4l2_sec.so;FIX_SONAME
-vendor/lib64/libgpudataproducer.so
 vendor/lib64/libOpenCL.so;MODULE_SUFFIX=_stock
 
 # Keymint / Gatekeeper / TEE
@@ -217,33 +211,7 @@ vendor/tee/driver/00000000-0000-0000-0000-564c544b4456
 
 # Media / Codec2
 vendor/firmware/mfc_fw.bin
-vendor/lib/libc2filterplugin.so
-vendor/lib/libExynosC2ComponentRM.so
-vendor/lib/libExynosC2ComponentStore.so
-vendor/lib/libExynosC2H263Dec.so
-vendor/lib/libExynosC2H263Enc.so
-vendor/lib/libExynosC2H264Dec.so
-vendor/lib/libExynosC2H264Enc.so
-vendor/lib/libExynosC2HevcDec.so
-vendor/lib/libExynosC2HevcEnc.so
-vendor/lib/libExynosC2Mpeg4Dec.so
-vendor/lib/libExynosC2Mpeg4Enc.so
-vendor/lib/libExynosC2Vp8Dec.so
-vendor/lib/libExynosC2Vp8Enc.so
 vendor/lib/libstagefright_foundation_vendor.so
-vendor/lib64/libc2filterplugin.so
-vendor/lib64/libExynosC2ComponentRM.so
-vendor/lib64/libExynosC2ComponentStore.so
-vendor/lib64/libExynosC2H263Dec.so
-vendor/lib64/libExynosC2H263Enc.so
-vendor/lib64/libExynosC2H264Dec.so
-vendor/lib64/libExynosC2H264Enc.so
-vendor/lib64/libExynosC2HevcDec.so
-vendor/lib64/libExynosC2HevcEnc.so
-vendor/lib64/libExynosC2Mpeg4Dec.so
-vendor/lib64/libExynosC2Mpeg4Enc.so
-vendor/lib64/libExynosC2Vp8Dec.so
-vendor/lib64/libExynosC2Vp8Enc.so
 vendor/lib64/libsec2lsi_conversion.so
 vendor/lib64/libstagefright_foundation_vendor.so
 
@@ -308,100 +276,28 @@ vendor/lib64/libsavsvc.so
 vendor/lib64/libscaler_hw.unifunc.so
 vendor/lib64/libscaler_sw.unifunc.so
 vendor/lib64/libsecnativefeature.so
-vendor/lib64/libsemnativecarrierfeature.so
 vendor/lib64/libsimba.media.samsung.so
 vendor/lib64/libskhynix_q2b_5022Q_shared.so
 vendor/lib64/libuniapi.so
 vendor/lib64/libuniplugin.so
-vendor/lib64/libuuid.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libVendorSemDataProps.so
-vendor/lib64/libVendorSemTelephonyProps.so
 vendor/lib64/libvideobeauty_interface.so
 vendor/lib64/libvkmanager_vendor.so
 
 # NFC
 
 # Samsung variants of AOSP libraries
-vendor/lib/libalsautils.so:vendor/lib/libalsautils_sec.so;FIX_SONAME
 vendor/lib/libaudioroute.so:vendor/lib/libaudioroute_sec.so;FIX_SONAME
 vendor/lib/libsensorndkbridge.so:vendor/lib/libsensorndkbridge_sec.so;FIX_SONAME
 vendor/lib/libtinyalsa.so:vendor/lib/libtinyalsa_sec.so;FIX_SONAME
-vendor/lib64/libalsautils.so:vendor/lib64/libalsautils_sec.so;FIX_SONAME
 vendor/lib64/libcodec2_soft_common.so:vendor/lib64/libcodec2_soft_common_sec.so;FIX_SONAME
 vendor/lib64/libomp.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libsensorndkbridge.so:vendor/lib64/libsensorndkbridge_sec.so;FIX_SONAME
 vendor/lib64/libtinyalsa.so:vendor/lib64/libtinyalsa_sec.so;FIX_SONAME
 
-# Sounds
-system/media/audio/notifications/8_bit_Bounce.ogg:product/media/audio/notifications/8_bit_Bounce.ogg
-system/media/audio/notifications/Chaos.ogg:product/media/audio/notifications/Chaos.ogg
-system/media/audio/notifications/Chocolate.ogg:product/media/audio/notifications/Chocolate.ogg
-system/media/audio/notifications/Coin.ogg:product/media/audio/notifications/Coin.ogg
-system/media/audio/notifications/Cosmic_Radio.ogg:product/media/audio/notifications/Cosmic_Radio.ogg
-system/media/audio/notifications/Crystal.ogg:product/media/audio/notifications/Crystal.ogg
-system/media/audio/notifications/Daydream.ogg:product/media/audio/notifications/Daydream.ogg
-system/media/audio/notifications/Deep_Thought.ogg:product/media/audio/notifications/Deep_Thought.ogg
-system/media/audio/notifications/Ding-Dong.ogg:product/media/audio/notifications/Ding-Dong.ogg
-system/media/audio/notifications/Idea.ogg:product/media/audio/notifications/Idea.ogg
-system/media/audio/notifications/Jump.ogg:product/media/audio/notifications/Jump.ogg
-system/media/audio/notifications/Laser.ogg:product/media/audio/notifications/Galaxy_Laser.ogg
-system/media/audio/notifications/Latch.ogg:product/media/audio/notifications/Latch.ogg
-system/media/audio/notifications/Molecule.ogg:product/media/audio/notifications/Molecule.ogg
-system/media/audio/notifications/Prism.ogg:product/media/audio/notifications/Prism.ogg
-system/media/audio/notifications/Pulse_Beam.ogg:product/media/audio/notifications/Pulse_Beam.ogg
-system/media/audio/notifications/Red_Dwarf.ogg:product/media/audio/notifications/Red_Dwarf.ogg
-system/media/audio/notifications/Signal.ogg:product/media/audio/notifications/Signal.ogg
-system/media/audio/notifications/Spaceline.ogg:product/media/audio/notifications/Spaceline.ogg
-system/media/audio/notifications/Sticky.ogg:product/media/audio/notifications/Sticky.ogg
-system/media/audio/notifications/Telegraph.ogg:product/media/audio/notifications/Telegraph.ogg
-system/media/audio/notifications/Telepathy.ogg:product/media/audio/notifications/Telepathy.ogg
-system/media/audio/notifications/Transmitter.ogg:product/media/audio/notifications/Transmitter.ogg
-system/media/audio/notifications/Vintage.ogg:product/media/audio/notifications/Vintage.ogg
-system/media/audio/notifications/Wobble.ogg:product/media/audio/notifications/Wobble.ogg
-system/media/audio/ringtones/80s_Phone.ogg:product/media/audio/ringtones/80s_Phone.ogg
-system/media/audio/ringtones/Asteroid.ogg:product/media/audio/ringtones/Asteroid.ogg
-system/media/audio/ringtones/Atomic_Bell.ogg:product/media/audio/ringtones/Atomic_Bell.ogg
-system/media/audio/ringtones/Basic_Bell.ogg:product/media/audio/ringtones/Basic_Bell.ogg
-system/media/audio/ringtones/Basic_Tone.ogg:product/media/audio/ringtones/Basic_Tone.ogg
-system/media/audio/ringtones/Beep-Beep.ogg:product/media/audio/ringtones/Beep-Beep.ogg
-system/media/audio/ringtones/Beep_Once.ogg:product/media/audio/ringtones/Beep_Once.ogg
-system/media/audio/ringtones/Bubble.ogg:product/media/audio/ringtones/Bubble.ogg
-system/media/audio/ringtones/Chime.ogg:product/media/audio/ringtones/Chime.ogg
-system/media/audio/ringtones/Chime_Time.ogg:product/media/audio/ringtones/Chime_Time.ogg
-system/media/audio/ringtones/Classic_Bell.ogg:product/media/audio/ringtones/Classic_Bell.ogg
-system/media/audio/ringtones/Dreamscape.ogg:product/media/audio/ringtones/Dreamscape.ogg
-system/media/audio/ringtones/Finding_Galaxy.ogg:product/media/audio/ringtones/Finding_Galaxy.ogg
-system/media/audio/ringtones/Flight.ogg:product/media/audio/ringtones/Flight.ogg
-system/media/audio/ringtones/Flying_Balloon.ogg:product/media/audio/ringtones/Flying_Balloon.ogg
-system/media/audio/ringtones/Galaxy_Bells.ogg:product/media/audio/ringtones/Galaxy_Bells.ogg
-system/media/audio/ringtones/Glassy_Bell.ogg:product/media/audio/ringtones/Glassy_Bell.ogg
-system/media/audio/ringtones/Haze.ogg:product/media/audio/ringtones/Haze.ogg
-system/media/audio/ringtones/Homecoming.ogg:product/media/audio/alarms/Homecoming.ogg
-system/media/audio/ringtones/Homecoming.ogg:product/media/audio/ringtones/Homecoming.ogg
-system/media/audio/ringtones/Icecubes.ogg:product/media/audio/ringtones/Icecubes.ogg
-system/media/audio/ringtones/Interstellar.ogg:product/media/audio/ringtones/Interstellar.ogg
-system/media/audio/ringtones/Over_the_Horizon.ogg:product/media/audio/ringtones/Over_the_Horizon.ogg
-system/media/audio/ringtones/Pick_It_Up.ogg:product/media/audio/ringtones/Pick_It_Up.ogg
-system/media/audio/ringtones/Pulse.ogg:product/media/audio/ringtones/Pulse.ogg
-system/media/audio/ringtones/Reflection.ogg:product/media/audio/ringtones/Reflection.ogg
-system/media/audio/ringtones/Retro_Beep.ogg:product/media/audio/ringtones/Retro_Beep.ogg
-system/media/audio/ringtones/Shimmer.ogg:product/media/audio/ringtones/Shimmer.ogg
-system/media/audio/ringtones/Smooth_Wave.ogg:product/media/audio/ringtones/Smooth_Wave.ogg
-system/media/audio/ringtones/Sparkle.ogg:product/media/audio/ringtones/Sparkle.ogg
-system/media/audio/ringtones/Starburst.ogg:product/media/audio/ringtones/Starburst.ogg
-system/media/audio/ringtones/Synth_Bell.ogg:product/media/audio/ringtones/Synth_Bell.ogg
-system/media/audio/ui/ChargingStarted.ogg:product/media/audio/ui_samsung/ChargingStarted.ogg
-system/media/audio/ui/Lock.ogg:product/media/audio/ui_samsung/Lock.ogg
-system/media/audio/ui/LowBattery.ogg:product/media/audio/ui_samsung/LowBattery.ogg
-system/media/audio/ui/Unlock.ogg:product/media/audio/ui_samsung/Unlock.ogg
-system/media/audio/ui/WirelessChargingStarted.ogg:product/media/audio/ui_samsung/WirelessChargingStarted.ogg
-
 # Thermal
 vendor/lib64/vendor.samsung.hardware.thermal@1.0.so
 
 # RIL
-vendor/bin/hw/rild
-vendor/etc/init/vendor.samsung.rild.rc
 vendor/etc/locale/plmn_delta_eng.bin
 vendor/etc/locale/plmn_delta_zh-rCN.bin
 vendor/etc/locale/plmn_delta_zh-rHK.bin
@@ -415,17 +311,26 @@ vendor/etc/plmn_delta_hktw.bin
 vendor/etc/plmn_delta_ltn.bin
 vendor/etc/plmn_delta_usagsm.bin
 vendor/etc/plmn_se13_prebuilt.bin
-vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_202404.xml
 vendor/lib/libsecril-client.so
-vendor/lib64/libril_sem.so
-vendor/lib64/libsec-ril.so
-vendor/lib64/libsecril-client.so
-vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.bridge-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.data-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.messaging-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so
+
+# RIL - from a14 - A145FXXS8CXJ2
+vendor/bin/hw/rild;DISABLE_DEPS|006374bbdd818b1d6ee83617ddabbf4073974e0e
+vendor/etc/init/vendor.samsung.rilchip.slsi.rc|95aa52333814b340e5064eae3a9bd5cb8a96a3ff|03089506392a76a2113f1656bd65998d8059d9f4
+vendor/etc/vintf/manifest/vendor.samsung.hardware.radio.exclude.slsi.xml|c3f8ea3f6228f2d572081b0c0ae29a251de4350b
+vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_33.xml|e9cdde9d05c5cce32f76bbb164437f43b3288157
+vendor/etc/vintf/manifest/vendor.samsung.hardware.sehradio_manifest_2_33.xml|ebbe359a9b2d78cb88debe79d9183c039afb7c01
+vendor/lib64/libSemDataProps.so|86a95ebb35d80cc1ec2bdd0f80601787f1ef88ba
+vendor/lib64/libSemTelephonyProps.so|659466f18732155cbf308c14924135f2e65a3f48
+vendor/lib64/libril_sem.so|d5032186f98c1ca5b619cab3bb944c6539fffd99
+vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|5f71c524cb5a34bb800c4340fd5cd6b6ad7841c8|34a9d6319063cc2feacd67e300e79c230a9e0671
+vendor/lib64/libsemnativecarrierfeature.so|fd821eb580a1f57b60cc483169da891376cbbb12
+vendor/lib64/libsecril-client.so|cbde0c49fd7812229ef92cabec5d28e331a8cc13
+vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so|669709f8ff7d3435592c518ad0ba087f42b65606
+vendor/lib64/vendor.samsung.hardware.radio.bridge-V1-ndk.so|a324420e0ecab5f08c606f28eb233b68792072c7
+vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so|e44c75cf85ac8f286cce8877544e2df0403579e2
+vendor/lib64/vendor.samsung.hardware.radio.data-V1-ndk.so|9d4b2dddfe22574fabc94231fc47d6a7ec99fcd1
+vendor/lib64/vendor.samsung.hardware.radio.messaging-V1-ndk.so|23184bdd3a38b864a17cabcd771ee7347da31495
+vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so|f89b327cf692da0aba6d4304592b52766b736e24
 
 # Sensors
 vendor/etc/init/init.sensorhub.rc
