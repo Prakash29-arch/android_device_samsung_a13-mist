@@ -39,14 +39,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     ProductName=a13nsxx \
     SystemExtName=a13nsxx
 
-PRODUCT_PROPERTY_OVERRIDES += \
-    debug.hwui.renderer=skiavk
-
-PRODUCT_PROPERTY_OVERRIDES += \
-    ro.hwui.texture_cache_size=72 \
-    ro.hwui.layer_cache_size=48 \
-    ro.hwui.r_render_thread_policy=1 \
-    dalvik.vm.dex2oat-filter=speed-profile
 
 # Disable window blurs by default to avoid SystemUI/BlurChoreographer stalls on a13
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
